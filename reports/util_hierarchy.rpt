@@ -1,0 +1,70 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed Dec 30 12:00:45 2026
+| Host         : SanukaPCs running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/work/mlkem-github/reports/util_hierarchy.rpt
+| Design       : mlkem
+| Device       : xc7a200tsbv484-2L
+| Speed File   : -2L
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------+---------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|     Instance     |        Module       | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------+---------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| mlkem            |               (top) |      12525 |      12496 |       0 |   29 | 10363 |      6 |     12 |         17 |
+|   (mlkem)        |               (top) |        183 |        183 |       0 |    0 |  1348 |      0 |      0 |          0 |
+|   u_add          |       poly_add_unit |         30 |         30 |       0 |    0 |    56 |      0 |      0 |          0 |
+|   u_cbd          |     shake256_cbd_sh |        173 |        173 |       0 |    0 |   312 |      0 |      0 |          0 |
+|     (u_cbd)      |     shake256_cbd_sh |         89 |         89 |       0 |    0 |   272 |      0 |      0 |          0 |
+|     u_cbd        |            cbd_unit |         84 |         84 |       0 |    0 |    40 |      0 |      0 |          0 |
+|   u_check        |        decaps_check |        432 |        432 |       0 |    0 |   576 |      0 |      1 |          0 |
+|   u_dload        |         decaps_load |        623 |        623 |       0 |    0 |  1110 |      0 |      0 |          1 |
+|     (u_dload)    |         decaps_load |        503 |        503 |       0 |    0 |  1073 |      0 |      0 |          0 |
+|     u_dec        |  byte_decode_unit_8 |         95 |         95 |       0 |    0 |    25 |      0 |      0 |          0 |
+|   u_emit         |         encaps_emit |        145 |        145 |       0 |    0 |    76 |      0 |      0 |          1 |
+|     u_enc        |  byte_encode_unit_7 |         55 |         55 |       0 |    0 |    23 |      0 |      0 |          0 |
+|     u_cmp        |       compress_unit |         60 |         60 |       0 |    0 |    11 |      0 |      0 |          1 |
+|   u_g            |            encaps_g |        171 |        171 |       0 |    0 |  1035 |      0 |      0 |          0 |
+|   u_hash         |             ek_hash |        394 |        394 |       0 |    0 |   299 |      0 |      1 |          0 |
+|   u_kout         |          keygen_out |        378 |        378 |       0 |    0 |   348 |      0 |      0 |          0 |
+|     (u_kout)     |          keygen_out |        316 |        316 |       0 |    0 |   329 |      0 |      0 |          0 |
+|     u_enc        |    byte_encode_unit |         62 |         62 |       0 |    0 |    19 |      0 |      0 |          0 |
+|   u_load         |         encaps_load |        447 |        447 |       0 |    0 |   552 |      0 |      0 |          0 |
+|     (u_load)     |         encaps_load |        378 |        378 |       0 |    0 |   533 |      0 |      0 |          0 |
+|     u_dec        |    byte_decode_unit |         70 |         70 |       0 |    0 |    19 |      0 |      0 |          0 |
+|   u_mac          |            poly_mac |        557 |        537 |       0 |   20 |   155 |      0 |      1 |          9 |
+|     (u_mac)      |            poly_mac |         50 |         43 |       0 |    7 |    63 |      0 |      0 |          0 |
+|     u_bm         |   poly_basemul_unit |        483 |        470 |       0 |   13 |    68 |      0 |      1 |          9 |
+|       u_bm       |        basecase_mul |        473 |        460 |       0 |   13 |    61 |      0 |      0 |          9 |
+|   u_mem          |            poly_mem |        155 |        155 |       0 |    0 |     0 |      6 |      6 |          0 |
+|     a_even       |            pm_ram12 |         66 |         66 |       0 |    0 |     0 |      1 |      1 |          0 |
+|     a_odd        |          pm_ram12_1 |         72 |         72 |       0 |    0 |     0 |      1 |      1 |          0 |
+|   u_ntt          |       poly_ntt_xfer |        392 |        383 |       0 |    9 |   133 |      0 |      3 |          6 |
+|     (u_ntt)      |       poly_ntt_xfer |         60 |         60 |       0 |    0 |    39 |      0 |      0 |          0 |
+|     u_ntt        |            ntt_core |        333 |        324 |       0 |    9 |    94 |      0 |      3 |          6 |
+|       u_mem      |        ntt_bank_mem |        142 |        142 |       0 |    0 |     2 |      0 |      2 |          0 |
+|       u_bfly     |            ntt_bfly |        144 |        143 |       0 |    1 |    50 |      0 |      0 |          6 |
+|         (u_bfly) |            ntt_bfly |         53 |         52 |       0 |    1 |    26 |      0 |      0 |          0 |
+|         u_mul_b  |            modmul_0 |         58 |         58 |       0 |    0 |    12 |      0 |      0 |          3 |
+|   u_samp         | shake128_sampler_sh |        178 |        178 |       0 |    0 |   311 |      0 |      0 |          0 |
+|     (u_samp)     | shake128_sampler_sh |        104 |        104 |       0 |    0 |   273 |      0 |      0 |          0 |
+|     u_sn         |          sample_ntt |         74 |         74 |       0 |    0 |    38 |      0 |      0 |          0 |
+|   u_seed         |      keygen_seed_sh |        233 |        233 |       0 |    0 |   787 |      0 |      0 |          0 |
+|   u_sp           |       keccak_sponge |       8044 |       8044 |       0 |    0 |  3265 |      0 |      0 |          0 |
+|     (u_sp)       |       keccak_sponge |       2562 |       2562 |       0 |    0 |  1658 |      0 |      0 |          0 |
+|     u_kf         |            keccak_f |       5482 |       5482 |       0 |    0 |  1607 |      0 |      0 |          0 |
++------------------+---------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

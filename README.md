@@ -17,7 +17,7 @@ The parameter set is chosen at run time.
 
 ## Contents
 
-[What ML-KEM does](#what-ml-kem-does) · [Architecture](#architecture) · [Inside the engines](#inside-the-engines) · [Memory map](#memory-map) · [Performance](#performance) · [Resources and timing](#resources-and-timing) · [Design decisions](#design-decisions) · [Debug journal](#debug-journal) · [Verification](#verification) · [Interface](#interface-of-mlkem) · [How to run](#how-to-run) · [Limitations](#limitations)
+[What ML-KEM does](#what-ml-kem-does) · [Architecture](#architecture) · [Inside the engines](#inside-the-engines) · [Memory map](#memory-map) · [Performance](#performance) · [Resources and timing](#resources-and-timing) · [Design decisions](#design-decisions) · [Debug journal](#debug-journal) · [Verification](#verification) · [Screenshots](#screenshots) · [Interface](#interface-of-mlkem) · [How to run](#how-to-run) · [Limitations](#limitations)
 
 ## What ML-KEM does
 
@@ -249,6 +249,20 @@ The whole core is then run on the NIST ACVP sample vectors (`tb/tb_nist.v`):
 
 `tb/tb_cycles.v` also runs KeyGen → Encaps → Decaps round trips for all three sets and checks that a tampered `c` gives a different key.
 
+## Screenshots
+
+**NIST vectors on the hardware core (Vivado simulator)**
+
+![tb_nist: 240 vectors pass](docs/sim_pass.png)
+
+**Implementation results (Vivado design runs)**
+
+![Vivado design runs](docs/design_runs.png)
+
+**Placed and routed device**
+
+![Routed design on Artix-7](docs/device.png)
+
 ## Interface of `mlkem`
 
 | Signal | Width | Direction | Meaning |
@@ -297,6 +311,7 @@ vvp cycles.vvp
 | `ref` | Python reference model and test-file generators |
 | `tests` | NIST vectors (from usnistgov/ACVP-Server) and scripts |
 | `reports` | Vivado utilization and timing reports |
+| `docs` | screenshots |
 
 ## Possible next steps
 
