@@ -1,4 +1,4 @@
-# ML-KEM (FIPS 203) hardware core in Verilog
+# Post-Quantum Cryptography Core [ML-KEM (FIPS 203)] KeyGen, Encaps, Decaps.
 
 A compact FPGA core for **ML-KEM**, the NIST post-quantum key-encapsulation standard.
 **KeyGen, Encaps and Decaps** for **ML-KEM-512, 768 and 1024** run on one core with one shared set of engines.
