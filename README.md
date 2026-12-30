@@ -211,6 +211,28 @@ Vivado 2025.2, post-route, out-of-context.
 Setup slack +0.363 ns, hold slack +0.096 ns, 0 failing endpoints of 20,846.
 Because the run is out-of-context, input and output port delays are **not** constrained. Full reports are in `reports/`.
 
+### LUT by block
+
+From `reports/util_hierarchy.rpt`, rounded shares of 12,525 LUT.
+
+| Block | LUT | Share |
+|---|---|---|
+| Keccak sponge (`u_sp`) | 8,044 | 64 % |
+| Key and ciphertext loaders | 1,070 | 9 % |
+| Seed, G and H(ek) engines | 798 | 6 % |
+| Multiply-accumulate | 557 | 4 % |
+| Output encoders | 523 | 4 % |
+| Decapsulation check | 432 | 3 % |
+| NTT and transfer | 392 | 3 % |
+| Matrix and noise samplers | 351 | 3 % |
+| Polynomial memory, adder, top-level control | 368 | 3 % |
+
+Keccak is by far the largest block, which is why sharing a single one mattered so much.
+
+### Power (Vivado estimate)
+
+0.574 W total on-chip: 0.450 W dynamic and 0.124 W static. This is a vectorless estimate with medium confidence, not a measurement.
+
 ### How the area came down
 
 An early KeyGen-only build had **three** separate Keccak instances and used **25,339 LUT**.
@@ -262,6 +284,10 @@ The whole core is then run on the NIST ACVP sample vectors (`tb/tb_nist.v`):
 **Placed and routed device**
 
 ![Routed design on Artix-7](docs/device.png)
+
+**Power estimate**
+
+![Vivado power estimate](docs/power.png)
 
 ## Interface of `mlkem`
 
@@ -332,4 +358,4 @@ vvp cycles.vvp
 
 **Sanuka**, digital design engineer and Software Engineering undergraduate, Sri Lanka.
 GitHub: [@Sanuka-cmd-net](https://github.com/Sanuka-cmd-net)
-Built step by step with AI assistance (Claude).
+Build with AI assistance help.
