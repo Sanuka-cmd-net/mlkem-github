@@ -359,3 +359,4 @@ vvp cycles.vvp
 **Sanuka**, digital design engineer and Software Engineering undergraduate, Sri Lanka.
 GitHub: [@Sanuka-cmd-net](https://github.com/Sanuka-cmd-net)
 Build with AI assistance help.
+Commercial use requires a license. Contact: nethmirasanuak@gmail.com
